@@ -1,6 +1,6 @@
 # Qwen4 Sem — Veja se o Qwen4 cabe no seu computador antes de baixar
 
-[![Qwen4 na sua máquina?](guia/assets/banner.jpg)](https://inematds.github.io/qwen4-sem/guia/)
+[![Qwen4 na sua máquina?](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-qwen4-sem/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -18,13 +18,13 @@
 
 O kit não instala nada sozinho: a sua IA (Claude Code ou Codex) faz isso com o seu sim.
 
-O Qwen4-35B-A3B da Alibaba tem pesos públicos sob Apache 2.0 e aceita texto, imagens e vídeo na arquitetura original. O nome **qwen4-sem** identifica o projeto do INEMA. O modelo é o **Qwen4-35B-A3B**.
+O Qwen4-35B-A3B da Alibaba tem pesos públicos sob Apache 2.0 e aceita texto, imagens e vídeo na arquitetura original. O nome **qwen4-sem** identifica o projeto do ARCKHÉ AI. O modelo é o **Qwen4-35B-A3B**.
 
-📖 Guia de uso (landing + passo a passo): **https://inematds.github.io/qwen4-sem/guia/** · [Playbook](PLAYBOOK.md)
+📖 Guia de uso (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-qwen4-sem/guia/** · [Playbook](PLAYBOOK.md)
 
 ### Para começar, cole este pedido na sua IA
 
-> Leia o repositório https://github.com/inematds/qwen4-sem (o README, o PLAYBOOK.md e a pasta ferramentas). Confira a memória (RAM), a memória da placa de vídeo e o espaço livre do meu computador e me diga, em linguagem simples e pela tabela do README, se vale tentar o Qwen4-35B-A3B ou um modelo menor. Não instale nem mude nada antes do meu sim. Com o meu sim: instale o motor indicado, baixe o modelo com contexto de 4.096 tokens e faça um teste curto. Depois rode comigo as quatro tarefas do kit, três vezes cada, preencha a ficha com acerto, pico de memória e tempo, e me explique o resultado. No fim, tire o modelo da memória.
+> Leia o repositório https://github.com/linnoff88-dev/arckhe-qwen4-sem (o README, o PLAYBOOK.md e a pasta ferramentas). Confira a memória (RAM), a memória da placa de vídeo e o espaço livre do meu computador e me diga, em linguagem simples e pela tabela do README, se vale tentar o Qwen4-35B-A3B ou um modelo menor. Não instale nem mude nada antes do meu sim. Com o meu sim: instale o motor indicado, baixe o modelo com contexto de 4.096 tokens e faça um teste curto. Depois rode comigo as quatro tarefas do kit, três vezes cada, preencha a ficha com acerto, pico de memória e tempo, e me explique o resultado. No fim, tire o modelo da memória.
 
 ---
 

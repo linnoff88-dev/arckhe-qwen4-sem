@@ -1,6 +1,6 @@
 # Qwen4 Sem — Mira si Qwen4 cabe en tu computadora antes de descargarlo
 
-[![¿Qwen4 en tu máquina?](guia/assets/banner-es.jpg)](https://inematds.github.io/qwen4-sem/guia/es/)
+[![¿Qwen4 en tu máquina?](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-qwen4-sem/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -18,13 +18,13 @@
 
 El kit no instala nada por sí solo: tu IA (Claude Code o Codex) lo hace cuando tú dices que sí.
 
-El Qwen4-35B-A3B de Alibaba tiene pesos públicos bajo la licencia Apache 2.0 y admite texto, imágenes y video en su arquitectura original. El nombre **qwen4-sem** identifica el proyecto de INEMA. El modelo es **Qwen4-35B-A3B**.
+El Qwen4-35B-A3B de Alibaba tiene pesos públicos bajo la licencia Apache 2.0 y admite texto, imágenes y video en su arquitectura original. El nombre **qwen4-sem** identifica el proyecto de ARCKHÉ AI. El modelo es **Qwen4-35B-A3B**.
 
-📖 Guía de uso (presentación + paso a paso): **https://inematds.github.io/qwen4-sem/guia/es/** · [Playbook (en portugués)](PLAYBOOK.md)
+📖 Guía de uso (presentación + paso a paso): **https://linnoff88-dev.github.io/arckhe-qwen4-sem/guia/es/** · [Playbook (en portugués)](PLAYBOOK.md)
 
 ### Para empezar, pega este pedido en tu IA
 
-> Lee el repositorio https://github.com/inematds/qwen4-sem (el README, el PLAYBOOK.md y la carpeta ferramentas). Revisa la memoria (RAM), la memoria de la tarjeta de video y el espacio libre de mi computadora y dime, en lenguaje sencillo y según la tabla del README, si vale la pena probar Qwen4-35B-A3B o un modelo más pequeño. No instales ni cambies nada antes de mi sí. Con mi sí: instala el motor indicado, descarga el modelo con un contexto de 4096 tokens y haz una prueba corta. Después ejecuta conmigo las cuatro tareas del kit, tres veces cada una, completa la ficha con aciertos, pico de memoria y tiempo, y explícame el resultado. Al final, quita el modelo de la memoria.
+> Lee el repositorio https://github.com/linnoff88-dev/arckhe-qwen4-sem (el README, el PLAYBOOK.md y la carpeta ferramentas). Revisa la memoria (RAM), la memoria de la tarjeta de video y el espacio libre de mi computadora y dime, en lenguaje sencillo y según la tabla del README, si vale la pena probar Qwen4-35B-A3B o un modelo más pequeño. No instales ni cambies nada antes de mi sí. Con mi sí: instala el motor indicado, descarga el modelo con un contexto de 4096 tokens y haz una prueba corta. Después ejecuta conmigo las cuatro tareas del kit, tres veces cada una, completa la ficha con aciertos, pico de memoria y tiempo, y explícame el resultado. Al final, quita el modelo de la memoria.
 
 ---
 

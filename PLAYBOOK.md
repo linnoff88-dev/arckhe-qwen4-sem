@@ -10,7 +10,7 @@ Dados públicos → comparativos.json → gráficos e exportação CSV
 1. **Você** obtém o kit e entra na pasta.
 
    ```console
-   git clone https://github.com/inematds/qwen4-sem.git
+   git clone https://github.com/linnoff88-dev/arckhe-qwen4-sem.git
    cd qwen4-sem
    python3 ferramentas/kit.py casos
    ```

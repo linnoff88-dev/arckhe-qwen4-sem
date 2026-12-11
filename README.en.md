@@ -1,6 +1,6 @@
 # Qwen4 Sem — Check whether Qwen4 fits on your computer before you download it
 
-[![Qwen4 on your machine?](guia/assets/banner-en.jpg)](https://inematds.github.io/qwen4-sem/guia/en/)
+[![Qwen4 on your machine?](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-qwen4-sem/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -18,13 +18,13 @@
 
 The kit installs nothing on its own: your AI (Claude Code or Codex) does that once you say yes.
 
-Alibaba's Qwen4-35B-A3B has publicly available weights under Apache 2.0, and its original architecture supports text, images and video. **qwen4-sem** is the name of the INEMA project. The model is **Qwen4-35B-A3B**.
+Alibaba's Qwen4-35B-A3B has publicly available weights under Apache 2.0, and its original architecture supports text, images and video. **qwen4-sem** is the name of the ARCKHÉ AI project. The model is **Qwen4-35B-A3B**.
 
-📖 User guide (landing + step by step): **https://inematds.github.io/qwen4-sem/guia/en/** · [Playbook (in Portuguese)](PLAYBOOK.md)
+📖 User guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-qwen4-sem/guia/en/** · [Playbook (in Portuguese)](PLAYBOOK.md)
 
 ### To get started, paste this request into your AI
 
-> Read the repository https://github.com/inematds/qwen4-sem (the README, PLAYBOOK.md and the ferramentas folder). Check my computer's memory (RAM), graphics card memory and free disk space, and tell me in plain language, using the README table, whether Qwen4-35B-A3B is worth trying or a smaller model is better. Do not install or change anything before I say yes. Once I say yes: install the recommended engine, download the model with a 4,096-token context and run a short test. Then run the kit's four tasks with me, three times each, fill in the worksheet with accuracy, peak memory and time, and explain the result. At the end, unload the model from memory.
+> Read the repository https://github.com/linnoff88-dev/arckhe-qwen4-sem (the README, PLAYBOOK.md and the ferramentas folder). Check my computer's memory (RAM), graphics card memory and free disk space, and tell me in plain language, using the README table, whether Qwen4-35B-A3B is worth trying or a smaller model is better. Do not install or change anything before I say yes. Once I say yes: install the recommended engine, download the model with a 4,096-token context and run a short test. Then run the kit's four tasks with me, three times each, fill in the worksheet with accuracy, peak memory and time, and explain the result. At the end, unload the model from memory.
 
 ---
 
